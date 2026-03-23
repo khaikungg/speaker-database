@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf /Users/khaikung/.npm/_cacache/content-v2/sha512/0b/f2)",
+      "Bash(npx create-next-app@14 /Users/khaikung/Speaker --typescript --tailwind --eslint --app --src-dir --no-import-alias --use-npm)",
+      "Bash(sudo chown:*)",
+      "Bash(npm cache:*)",
+      "Bash(npm install:*)",
+      "Bash(npx next:*)",
+      "Bash(npx tsc:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(ls -la /Users/khaikung/Speaker/.env*)"
+    ]
+  }
+}
